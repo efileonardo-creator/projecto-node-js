@@ -13,12 +13,12 @@ import {
 
 router.get('/', bienvenida);
 
-router.get('/items', getAllProducts); 
+router.get('/productos', getAllProducts); 
 
-router.get('/items/:id', authentication, getProductById); 
+router.get('/productos/:id', authentication, getProductById); 
 
-router.post('/items', authentication, createProduct); 
+router.post('/productos', authentication, createProduct); 
 
-router.delete('/items/:id', authentication, deleteProduct);
+router.delete('/productos/:id', authentication, deleteProduct);
 
 export default router; 
