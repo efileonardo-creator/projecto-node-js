@@ -85,3 +85,40 @@ Requerimiento  #8: Despliegue a producción
 ● Configura tu archivo vercel.json 
 OK ● Crea un nuevo proyecto en vercel 
 OK ● Despliega tu proyecto a producción 
+
+
+
+Links:
+
+GITHUB
+
+Vercel
+
+Estaré actualizando lo que me falta pero dejo los links ya publicados.
+
+Rutas:
+
+GET 
+
+/api/productos
+
+/api/productos/id
+
+DELETE
+
+/api/productos/id
+
+POST
+/api/productos
+/auth/login/
+{
+email: admin@gmail.com;
+password: 123456
+}
+
+Y estaré agregando el UPDATE en estos dias.
+UPDATE
+api/productos/id
+Muchas gracias profe por las clases, realmente aprendí muchisimo.
+
+Saludos!

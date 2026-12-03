@@ -1,5 +1,7 @@
 # 🛍️ API REST de productos
 
+API desarrollada por Leonardo Keienburg
+
 API desarrollada con **Node.js** y **Express** para consultar y administrar productos de una tienda. Utiliza **Firebase Firestore** como base de datos y **JWT** para proteger las rutas de productos.
 
 > Proyecto integrador de Node.js · Backend REST
@@ -93,8 +95,8 @@ Content-Type: application/json
 
 ```json
 {
-  "email": "tu_usuario",
-  "password": "tu_contraseña"
+  "email": "admin@gmail.com",
+  "password": "123456"
 }
 ```
 
@@ -112,15 +114,15 @@ El token tiene una vigencia de una hora. Las credenciales de acceso de ejemplo e
 |---|---|---|---|
 | `GET` | `/` | Página de bienvenida | No |
 | `POST` | `/auth/login` | Inicia sesión y devuelve un JWT | No |
-| `GET` | `/api/items` | Lista todos los productos | Sí |
-| `GET` | `/api/items/:id` | Obtiene un producto por su ID | Sí |
-| `POST` | `/api/items` | Crea un producto | Sí |
-| `DELETE` | `/api/items/:id` | Elimina un producto por su ID | Sí |
+| `GET` | `/api/productos` | Lista todos los productos | Sí |
+| `GET` | `/api/productos/:id` | Obtiene un producto por su ID | Sí |
+| `POST` | `/api/productos` | Crea un producto | Sí |
+| `DELETE` | `/api/productos/:id` | Elimina un producto por su ID | Sí |
 
 ### Crear un producto
 
 ```http
-POST /api/items
+POST /api/productos
 Authorization: Bearer <token>
 Content-Type: application/json
 ```
