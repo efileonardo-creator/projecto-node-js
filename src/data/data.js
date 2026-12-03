@@ -2,6 +2,7 @@ import 'dotenv/config';
 import { initializeApp } from "firebase/app"; 
 import { getFirestore } from 'firebase/firestore'; 
 
+
 const requiredEnvVars = [
     'FIREBASE_API_KEY',
     'FIREBASE_AUTH_DOMAIN',
@@ -26,6 +27,7 @@ const firebaseConfig = {
  
   // Initialize Firebase 
 const app = initializeApp(firebaseConfig); 
+console.log('Firebase app initialized with config:', firebaseConfig);
  
   // Initialize Firestore 
 const db = getFirestore(app); 

@@ -13,7 +13,7 @@ import {
 
 router.get('/', bienvenida);
 
-router.get('/items', authentication, getAllProducts); 
+router.get('/items', getAllProducts); 
 
 router.get('/items/:id', authentication, getProductById); 
 
