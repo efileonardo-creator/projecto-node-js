@@ -1,0 +1,20 @@
+# Dependencias
+node_modules/
+firestore-bulk/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Registros
+*.log
+npm-debug.log*
+
+# Archivos generados (si los usas)
+coverage/
+dist/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
